@@ -1,7 +1,4 @@
 this is b!
 
-<<<<<<< HEAD
 GGGGG
-=======
 BBB
->>>>>>> new-feature-branch
