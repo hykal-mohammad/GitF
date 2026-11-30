@@ -1,1 +1,2 @@
 this file is a helper file to b.txt
+it helps BB with it's dealy tasks
